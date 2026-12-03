@@ -1,0 +1,31 @@
+{
+  "name": "Restrukturisasi AdaPundi",
+  "short_name": "AdaPundi",
+  "description": "Panduan restrukturisasi AdaPundi lengkap: syarat, kontak resmi, dan langkah pengajuan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef7f1",
+  "theme_color": "#0dcf66",
+  "icons": [
+    {
+      "src": "/logo-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
